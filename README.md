@@ -1,5 +1,5 @@
 # 💫 About Me:
-Olá! Eu sou Danilo 👋<br><br>🚀 Sobre mim<br>Desenvolvedor focado em Backend, DevOps e Infraestrutura, com experiência em automações, containers Docker, ambientes Linux e integração de sistemas.<br><br>🛠 Tecnologias<br>Python • Docker • Linux • AWS • Kubernetes • GitLab CI/CD<br><br>📌 Projetos<br>- Portal interno de documentação corporativa<br>- Sistema automatizado de geração de assinaturas Gmail<br><br>📊 Estatísticas<br>(stats github)<br><br>
+Olá! Eu sou Danilo 👋<br><br>🚀 Sobre mim<br>Desenvolvedor focado em Backend, DevOps e Infraestrutura, com experiência em automações, containers Docker, ambientes Linux e integração de sistemas.<br><br>🛠 Tecnologias<br>Python • Docker • Linux • AWS • Kubernetes • GitLab CI/CD<br><br>📌 Projetos<br>- Portal interno de documentação corporativa<br>- Sistema automatizado de geração de assinaturas Gmail<br><br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sudxrio/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:danilo_sudario@hotmail.com) 
